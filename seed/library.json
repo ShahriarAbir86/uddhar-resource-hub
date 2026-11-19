@@ -1,0 +1,205 @@
+{
+  "styles": [
+    {
+      "id": "guidebook",
+      "name": "GuideBook (carousel, PDF guide, covers)",
+      "needsMode": false,
+      "rules": "The GuideBook look (DSA Learning Roadmap): cream paper, navy ink, ONE orange accent; thick 4px navy borders with hard offset shadows (no blur); numbered discs, pill chips, halftone sun + ground line, faceless orange student hero with graduation cap; Bangla headlines with English terms and one orange phrase; text-only numbered step slides (3 per slide); logo on a navy chip; progress bar + tag pill + registration marks. Outputs: carousel slides (design 4:5 first, all sizes via the --u unit), A4 learning-guide PDF (document.html), 9:16 Reels thumbnail/covers, any post. Max 10 images per post (Part 1/Part 2). Read STYLE_GUIDE.md sections 2-8 and look at reference/ before writing.",
+      "desc": "The GuideBook look for slides, carousels, posts, A4 PDF guides and cover images. Pick formats below; all are exported together.",
+      "addDirs": [
+        "C:/Educational/Phitron/Uddhar/Styles/GuideBook-Style"
+      ],
+      "spec": "C:/Educational/Phitron/Uddhar/Styles/GuideBook-Style/STYLE_GUIDE.md (sections 2-8; 9 is the video version). Also look at C:/Educational/Phitron/Uddhar/Styles/GuideBook-Style/reference/ and src/lib.mjs (baseCss, hero, chrome components to imitate)"
+    },
+    {
+      "id": "dsa-carousel",
+      "name": "DSA Carousel Builder kit (JSON spec)",
+      "needsMode": false,
+      "rules": "Cream paper page, navy ink, ONE orange accent; thick 4px navy borders with hard offset shadows (no blur); faceless orange student hero with graduation cap on a halftone sun + ground line; Bangla titles with English terms and one orange phrase; text-only numbered step slides (3 per slide); 1080x1350 slides, max 10 per post (Part 1/Part 2); navy SAVE SHARE end card; logo on a navy chip. Follow STYLE_GUIDE.md and use lib/ + build/build-carousel.mjs.",
+      "desc": "The DSA Roadmap carousel look (Light).",
+      "addDirs": [
+        "C:/Educational/Phitron/Uddhar/Styles/DSA-Carousel-Style"
+      ],
+      "spec": "C:/Educational/Phitron/Uddhar/Styles/DSA-Carousel-Style/STYLE_GUIDE.md (also read SKILL.md, checklists/QA_CHECKLIST.md, reference/png-part1)"
+    },
+    {
+      "id": "dsa-guidebook",
+      "name": "DSA Book (A4 study resource)",
+      "needsMode": true,
+      "rules": "A4 print-first study guidebook: white pages, navy headings, one orange accent, cream tint boxes. Bangla notes with English terms, English exam answers. Chapter cover (big orange number + one illustration) + chapter body + exam questions (Section A/B/C). Light or Dark cover edition (body stays white). Follow STYLE_GUIDE.md and use css/guidebook.css + build/build-chapter.mjs.",
+      "desc": "The Data Structures & Algorithms guidebook look. Choose Light or Dark cover.",
+      "addDirs": [
+        "C:/Educational/Phitron/Uddhar/Styles/DSA-Guidebook-Style"
+      ],
+      "spec": "C:/Educational/Phitron/Uddhar/Styles/DSA-Guidebook-Style/STYLE_GUIDE.md (also read SKILL.md, illustrations/ILLUSTRATION_SYSTEM.md, checklists/QA_CHECKLIST.md)"
+    },
+    {
+      "id": "uddhar-light",
+      "name": "Uddhar Light (Animation Story look)",
+      "needsMode": false,
+      "rules": "Light theme: cream #FEEEE7 page, navy #101B49 ink, orange #F2530F accent only for the active idea. Paper texture (source/assets/paper_light.png), hard-offset-shadow cards with thick navy borders, halftone sun, ground line + dashed horizon, registration marks, orange progress bar, faceless student hero with graduation cap for hook slides; plain text-only slides for step lists. Logo: white wordmark on a navy chip.",
+      "desc": "The look of the DSA Roadmap carousel: cream paper, navy ink, orange accent.",
+      "addDirs": [
+        "C:\\Educational\\Phitron\\Uddhar\\DSA-Roadmap-Carousel"
+      ],
+      "spec": "C:/Educational/Phitron/Uddhar/DSA-Roadmap-Carousel/src/lib.mjs (hero SVG, chrome, base CSS to imitate) and src/build-carousel.mjs (slide structure)"
+    },
+    {
+      "id": "uddhar-dark",
+      "name": "Uddhar Dark (navy)",
+      "needsMode": false,
+      "rules": "Dark theme: navy #101B49 page, cream #FEEEE7 ink, orange #F2530F accent only. Same paper-cut / hard-shadow language as Uddhar Light, inverted. White logo wordmark sits directly on navy.",
+      "desc": "Navy version of the same system."
+    },
+    {
+      "id": "animation-story",
+      "name": "Animation Story",
+      "needsMode": true,
+      "rules": "Paper-cut documentary world, faceless orange hero, halftone sun and skyline, hard-offset cards, HUD, official logo top-left, navy end card. Orange is the only accent. Light (cream) or Dark (navy) must be chosen.",
+      "desc": "Story / career / context content. Choose Light or Dark.",
+      "addDirs": [
+        "C:\\Educational\\Phitron\\Uddhar\\uddhar-discrete-math-reels\\styles\\animation-story"
+      ],
+      "spec": "C:/Educational/Phitron/Uddhar/uddhar-discrete-math-reels/styles/animation-story/STYLE_GUIDE.md"
+    },
+    {
+      "id": "whiteboard",
+      "name": "Whiteboard",
+      "needsMode": false,
+      "rules": "Clean white board, navy marker strokes, orange marker only for the active concept, picture before text, at most 7 visible words at a time, no gradients or glow.",
+      "desc": "Explainer / concept look.",
+      "addDirs": [
+        "C:\\Educational\\Phitron\\Uddhar\\uddhar-discrete-math-reels\\styles\\whiteboard"
+      ],
+      "spec": "C:/Educational/Phitron/Uddhar/uddhar-discrete-math-reels/styles/whiteboard/WHITEBOARD_STYLE.md"
+    },
+    {
+      "id": "clean-brand",
+      "name": "Clean Brand (minimal)",
+      "needsMode": false,
+      "rules": "Minimal: white/warm-white page, navy headings, orange highlight, generous spacing, no decoration beyond thin rules. Good for documents and handouts.",
+      "desc": "Plain, professional, document-friendly."
+    }
+  ],
+  "brandKits": [
+    {
+      "id": "uddhar",
+      "name": "Uddhar",
+      "colors": [
+        "#101B49",
+        "#F2530F",
+        "#FFFFFF",
+        "#FEEEE7",
+        "#F6F6F7"
+      ],
+      "colorNames": [
+        "Deep Navy",
+        "Primary Orange",
+        "White",
+        "Light Cream",
+        "Neutral"
+      ],
+      "fonts": [
+        "Hind Siliguri (Bangla)",
+        "Plus Jakarta Sans (Latin)"
+      ],
+      "logo": "source/assets/Uddhar_logo.svg (also Uddhar_logo_orange.svg, Uddhar_logo_white.svg)",
+      "guidelineFile": "brand/BRAND_GUIDELINE.md",
+      "guideline": "",
+      "desc": "Official Uddhar identity. Never redraw or recolour the logo; on light backgrounds put the white-wordmark logo on a navy chip."
+    }
+  ],
+  "formats": [
+    {
+      "id": "fb-4x5",
+      "label": "Facebook / Instagram feed 4:5",
+      "kind": "png",
+      "w": 1080,
+      "h": 1350,
+      "ratio": "4:5",
+      "group": "Social images"
+    },
+    {
+      "id": "sq-1x1",
+      "label": "Square 1:1 (Facebook, Instagram, LinkedIn)",
+      "kind": "png",
+      "w": 1080,
+      "h": 1080,
+      "ratio": "1:1",
+      "group": "Social images"
+    },
+    {
+      "id": "story-9x16",
+      "label": "Story / Reel cover 9:16",
+      "kind": "png",
+      "w": 1080,
+      "h": 1920,
+      "ratio": "9:16",
+      "group": "Social images"
+    },
+    {
+      "id": "fb-link-191",
+      "label": "Facebook link / OG image 1.91:1",
+      "kind": "png",
+      "w": 1200,
+      "h": 630,
+      "ratio": "1.91:1",
+      "group": "Social images"
+    },
+    {
+      "id": "linkedin-191",
+      "label": "LinkedIn landscape 1.91:1",
+      "kind": "png",
+      "w": 1200,
+      "h": 627,
+      "ratio": "1.91:1",
+      "group": "Social images"
+    },
+    {
+      "id": "x-16x9",
+      "label": "X / Twitter 16:9",
+      "kind": "png",
+      "w": 1600,
+      "h": 900,
+      "ratio": "16:9",
+      "group": "Social images"
+    },
+    {
+      "id": "yt-thumb",
+      "label": "YouTube thumbnail 16:9",
+      "kind": "png",
+      "w": 1280,
+      "h": 720,
+      "ratio": "16:9",
+      "group": "Social images"
+    },
+    {
+      "id": "pdf-slides-4x5",
+      "label": "PDF of slides (4:5, one slide per page)",
+      "kind": "pdf-slides",
+      "w": 1080,
+      "h": 1350,
+      "ratio": "4:5",
+      "group": "PDF"
+    },
+    {
+      "id": "pdf-a4",
+      "label": "PDF A4 document (needs a document source)",
+      "kind": "pdf-a4",
+      "ratio": "A4",
+      "group": "PDF"
+    },
+    {
+      "id": "html-site",
+      "label": "HTML site / page (open in any browser)",
+      "kind": "html-site",
+      "group": "Web"
+    },
+    {
+      "id": "zip-all",
+      "label": "ZIP of everything above",
+      "kind": "zip",
+      "group": "Bundle"
+    }
+  ]
+}
