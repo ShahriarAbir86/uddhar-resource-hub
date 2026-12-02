@@ -27,9 +27,3 @@ Needs Node.js. The exporter needs Python + Playwright (`pip install playwright`,
 - Google Drive: paths come from the Drive for desktop mount (default `H:\My Drive\Projects_Shahriar`). Web links: paste an exact folder link on a resource, otherwise the button opens a Drive search for the name.
 - Sizes far from the design's main ratio (for example 9:16 or 16:9 from a 4:5 design) should be checked in Results.
 - Security: listens on 127.0.0.1 only, checks the Host header, API needs a cookie issued to the app page.
-
-## Why this exists
-Built to remove manual, repetitive work from a marketing and content team's production flow. Before, every reel, carousel and guide lived in scattered folders on one PC and one Google Drive, and each output size (Facebook 4:5, story 9:16, LinkedIn, YouTube thumbnail, A4 PDF) was rebuilt by hand. The Hub gives one searchable gallery with PC and Drive locations one click away, and the Builder turns a single content dump into every format in one pass, with brand kit and style applied consistently. Companion app: Claude Video Maker (project-based reel builder), in the [uddhar-discrete-math-reels](https://github.com/ShahriarAbir86/uddhar-discrete-math-reels) repo under `app/`.
-
-## Public copy
-Personal Google Drive links and folder ids were removed from this public copy. Set your own Drive folder in Settings; the seeded gallery entries only appear for paths that exist on your machine.

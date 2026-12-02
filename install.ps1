@@ -3,7 +3,9 @@ $ErrorActionPreference = "Stop"
 $app = Split-Path -Parent $MyInvocation.MyCommand.Path
 function Have($c) { [bool](Get-Command $c -ErrorAction SilentlyContinue) }
 Write-Host "`nUddhar Resource Hub: setup" -ForegroundColor Cyan
-if (-not (Have "node")) { Write-Host "Node.js is required -> winget install OpenJS.NodeJS.LTS" -ForegroundColor Yellow; exit 1 }
+& powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $app "Install-Requirements.ps1") -App $app -Kind rh
+$env:Path = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User")
+if (-not (Have "node")) { Write-Host "Node.js still not found: restart the PC/terminal and run setup again." -ForegroundColor Yellow; exit 1 }
 $warn = @()
 if (-not (Have "python")) { $warn += "Python not found (needed to export PNG/PDF) -> winget install Python.Python.3.12" }
 else {

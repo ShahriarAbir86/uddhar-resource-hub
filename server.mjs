@@ -26,7 +26,7 @@ const DEFAULTS = {
   port: 4195, dataDir: "",
   localRoot: "C:\\Educational\\Phitron\\Uddhar\\Resource-Builds",     // new builds are written here: <localRoot>\<slug>\
   driveDir: "H:\\My Drive\\Projects_Shahriar", driveSub: "Resources", // and mirrored to <driveDir>\<driveSub>\<slug>\
-  driveRootUrl: "",
+  driveRootUrl: "https://drive.google.com/drive/folders/1L-l5LPTlUDMhgCyZJQJiH0R2E1si_gXj",
   autoDrive: true, claudePath: "", model: "", effort: "", permission: "acceptEdits", maxMinutes: 45, language: "bn",
   scanRoots: ["C:\\Educational\\Phitron\\Uddhar"],
 };
@@ -66,7 +66,7 @@ function seedHub() {
     { title: "Banner + OG images", type: "image", tags: ["Brand", "Image"], desc: "Banner.jpg, OG image v1/v2.", local: `${U}\\OG image.png`, drive: "" },
   ];
   const t = new Date().toISOString();
-  const DL = {};
+  const DL = {"EP01-mathematical-induction": "1goSgN7825jmZvzgr8z_Om24DK7Im4izy", "EP01-mathematical-induction-story-dark": "19I2p6FOKIpseXa5tNeWDCSr0tFpbSpEX", "EP02-Assignment-deadline": "1s1DWPL1HRM08Pdo2IbTPP_7o9B3TRMzJ", "EP02-Assignment-deadline-light": "10ztuHXxAAFTyKUiqk65wtx3qr1OfcT-M", "CVM-dsa-guide": "1UrjZ1B7Ktiof_DLbUZYGWJap0qI_TZwE", "DS-Algorithms-Resource": "19VxxhbyD65NdMJ-hx9vF2NGVgBEtm3wc"};
   return { schema: 1, items: s.filter((x) => exists(x.local) || exists(x.drive)).map((x) => ({ id: slug(x.title).slice(0, 24) + "-" + uid(2), ...x, url: DL[path.basename(x.drive || "")] ? "https://drive.google.com/drive/folders/" + DL[path.basename(x.drive)] : "", links: [], poster: "", source: "registered", createdAt: t, updatedAt: t })) };
 }
 if (!hub) { hub = seedHub(); saveHub(); }
@@ -118,6 +118,8 @@ function ensurePosters() { let ch = false; for (const it of hub.items) if (!it.p
 
 // ---------- library (styles, brand kits, formats) ----------
 const seedLib = rj(path.join(here, "seed", "library.json"), { styles: [], brandKits: [], formats: [] });
+// Lemo film styles are generated at install time (lemo_styles.py), not committed: CC BY-NC.
+seedLib.styles = [...(seedLib.styles || []), ...(rj(path.join(here, "seed", "lemo-styles.json"), { styles: [] }).styles || [])];
 function loadLibrary() {
   const lib = rj(D("library", "library.json"), { styles: [], brandKits: [], formats: [] });
   for (const k of ["styles", "brandKits", "formats"]) { lib[k] = lib[k] || []; for (const s of seedLib[k] || []) if (!lib[k].some((x) => x.id === s.id)) lib[k].push({ ...s, builtin: true }); }
